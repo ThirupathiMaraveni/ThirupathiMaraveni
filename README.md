@@ -1,70 +1,67 @@
 <div align="center">
 
-<!-- Animated Wave Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0d9488&height=220&section=header&text=Thirupathi%20Maraveni&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20(AI%2FML)%20%7C%20Full-Stack%20%26%20Applied%20AI%20Developer&descSize=17&descAlignY=62&animation=fadeIn" alt="Thirupathi Maraveni Banner" />
+<!-- Custom Animated AI Neural Constellation Hero -->
+<img width="100%" src="./assets/hero-banner.svg" alt="Thirupathi Maraveni — Full-Stack & Applied AI Developer" />
 
-<!-- Dynamic Typing Subtitle -->
+<br/>
+
+<!-- Animated Typing Tagline -->
 <a href="https://thirupathi-portfolio-one.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=B.Tech+CSE+(AI%2FML)+%40+Lovely+Professional+University;Building+Full-Stack+Web+Apps+%26+Applied+AI+Systems;FastAPI+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Gemini;Open+to+SWE%2C+Full-Stack+%26+AI%2FML+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=B.Tech+CSE+(AI%2FML)+%40+Lovely+Professional+University;Shipping+Full-Stack+Web+Apps+%26+Verified+AI+Systems;FastAPI+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Gemini;Open+to+SWE%2C+Full-Stack+%26+AI%2FML+Internships" alt="Typing Subtitle" />
 </a>
 
 <br/>
 
-<!-- Quick Links & Views -->
+<!-- Action Badges -->
 <a href="https://thirupathi-portfolio-one.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-thirupathi--portfolio--one.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-Live%20Site-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/thirupathimaraveni">
-  <img src="https://img.shields.io/badge/LinkedIn-thirupathimaraveni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:thirupathimaraveni21@gmail.com">
-  <img src="https://img.shields.io/badge/Email-thirupathimaraveni21%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Gmail-Message%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=ThirupathiMaraveni&label=Profile%20Views&color=0d9488&style=for-the-badge" alt="Profile Views" />
+
+<br/><br/>
+
+<!-- Custom Animated Interactive Terminal -->
+<img width="96%" src="./assets/ai-terminal.svg" alt="Thirupathi Maraveni Terminal Profile" />
+
+<br/><br/>
+
+<!-- Animated Metric Bento Cards -->
+<img width="96%" src="./assets/impact-cards.svg" alt="Engineering Impact Highlights" />
 
 </div>
 
 ---
 
-## About Me
-
-```yaml
-name: Thirupathi Maraveni
-education: B.Tech in Computer Science & Engineering (AI/ML) @ Lovely Professional University (Aug 2025 – Present)
-location: Phagwara, Punjab, India
-focus:
-  - Full-Stack Web Applications (React, TypeScript, FastAPI, Django, Flask)
-  - Applied AI & NLP Systems with Deterministic Verification & Human-in-the-Loop Workflows
-  - Relational Databases, REST APIs, and Cloud Deployments (Vercel, Render, Docker)
-campus_roles:
-  - Editor @ Macbease Startup
-  - Volunteer @ Student Career Committee
-currently_open_to: Web Development, Software Engineering & AI/ML Internships
-```
-
----
-
-## Featured Projects
+## Featured Deployed Products
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌍 Vernacular — Learn in Your Language</h3>
       <p>
-        AI-powered primary-school teaching assistant that translates lessons &amp; spoken explanations across
-        <strong>21 languages</strong> via a <strong>10-step modular pipeline</strong>, multi-signal quality flagging
-        (<code>GREEN</code>/<code>YELLOW</code>/<code>RED</code>), teacher human-in-the-loop review, Web Speech studio,
+        AI-powered primary-school teaching assistant translating lessons &amp; spoken explanations across
+        <strong>21 languages</strong> via a <strong>10-step modular pipeline</strong>, multi-signal quality gating
+        (<code>GREEN</code> / <code>YELLOW</code> / <code>RED</code>), teacher review workflows, Web Speech studio,
         and real <code>sacrebleu</code> BLEU/chrF evaluation.
       </p>
       <p>
-        <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>sacrebleu</code> <code>Tailwind CSS</code>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
       </p>
       <p>
         <a href="https://vernacular-one.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-vernacular--one.vercel.app-0d9488?style=flat-square&logo=vercel&logoColor=white" alt="Vernacular Live" />
+          <img src="https://img.shields.io/badge/Live%20App-vernacular--one.vercel.app-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Vernacular Live" />
         </a>
         <a href="https://github.com/ThirupathiMaraveni/Vernacular---Learn-your-Language">
-          <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Vernacular Source" />
+          <img src="https://img.shields.io/badge/Repo-Source-181717?style=for-the-badge&logo=github" alt="Vernacular Source" />
         </a>
       </p>
     </td>
@@ -76,14 +73,17 @@ currently_open_to: Web Development, Software Engineering & AI/ML Internships
         downloadable PDF reports and persistent SQLite inspection history.
       </p>
       <p>
-        <code>Python</code> <code>Streamlit</code> <code>Google Gemini API</code> <code>SQLite</code>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       </p>
       <p>
         <a href="https://mendverse-ai.streamlit.app/">
-          <img src="https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Mendverse Live" />
+          <img src="https://img.shields.io/badge/Live%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Mendverse Live" />
         </a>
         <a href="https://github.com/ThirupathiMaraveni/MENDVERSE-AI">
-          <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Mendverse Source" />
+          <img src="https://img.shields.io/badge/Repo-Source-181717?style=for-the-badge&logo=github" alt="Mendverse Source" />
         </a>
       </p>
     </td>
@@ -92,36 +92,40 @@ currently_open_to: Web Development, Software Engineering & AI/ML Internships
     <td width="50%" valign="top">
       <h3>🎯 CareerLens — Resume &amp; Career Matcher</h3>
       <p>
-        Smart resume and career evaluation platform that helps students measure how well their skills match
-        target internships, spot skill gaps, and get actionable recommendations to become career-ready.
+        Smart resume and career evaluation platform helping students quantify how well their skills match target
+        internships, uncover missing competencies, and act on tailored growth paths.
       </p>
       <p>
-        <code>Python</code> <code>Flask</code> <code>HTML</code> <code>CSS</code> <code>Vercel</code>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p>
         <a href="https://career-lens-olive.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Demo-career--lens--olive.vercel.app-1e3a8a?style=flat-square&logo=vercel&logoColor=white" alt="CareerLens Live" />
+          <img src="https://img.shields.io/badge/Live%20App-career--lens--olive.vercel.app-1e3a8a?style=for-the-badge&logo=vercel&logoColor=white" alt="CareerLens Live" />
         </a>
         <a href="https://github.com/ThirupathiMaraveni/CareerLens">
-          <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="CareerLens Source" />
+          <img src="https://img.shields.io/badge/Repo-Source-181717?style=for-the-badge&logo=github" alt="CareerLens Source" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>💼 Developer Portfolio</h3>
+      <h3>💼 Personal Developer Portfolio</h3>
       <p>
-        Personal developer portfolio highlighting full-stack projects, certifications, campus leadership,
-        and contact channels in a fast, responsive web experience.
+        Responsive personal developer showcase featuring live project demos, technical stack, Oracle &amp; Infosys
+        certifications, campus leadership roles, and direct contact links.
       </p>
       <p>
-        <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vercel</code> <code>Netlify</code>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JS" />
       </p>
       <p>
         <a href="https://thirupathi-portfolio-one.vercel.app">
-          <img src="https://img.shields.io/badge/Live%20Site-Portfolio-0284c7?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio Live" />
+          <img src="https://img.shields.io/badge/Live%20Site-Portfolio-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Live" />
         </a>
         <a href="https://github.com/ThirupathiMaraveni/thirupathi-portfolio">
-          <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Portfolio Source" />
+          <img src="https://img.shields.io/badge/Repo-Source-181717?style=for-the-badge&logo=github" alt="Portfolio Source" />
         </a>
       </p>
     </td>
@@ -130,7 +134,7 @@ currently_open_to: Web Development, Software Engineering & AI/ML Internships
 
 ---
 
-## Tech Stack & Tools
+## Tech Stack & Toolbox
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,react,fastapi,django,flask,tailwind,postgres,mongodb,sqlite,docker,kubernetes,vercel,firebase,git,github,vscode&perline=10" alt="Tech Stack Icons" />
@@ -138,29 +142,37 @@ currently_open_to: Web Development, Software Engineering & AI/ML Internships
 
 <br/>
 
-| Domain | Technologies |
+<details>
+<summary><b>Click to expand complete Technical Matrix &amp; CS Fundamentals</b></summary>
+
+| Domain | Technologies & Concepts |
 | :--- | :--- |
 | **Languages** | Python, C++, C, TypeScript, JavaScript, SQL |
-| **Web & APIs** | React, FastAPI, Django, Flask, Tailwind CSS, REST APIs, HTML, CSS |
-| **AI, ML & Evaluation** | Google Gemini API, Scikit-learn, `sacrebleu` (BLEU / chrF) |
+| **Web & APIs** | React, FastAPI, Django, Flask, Tailwind CSS, REST APIs, HTML5, CSS3 |
+| **AI, ML & NLP** | Google Gemini API, Scikit-learn, `sacrebleu` (BLEU / chrF) |
 | **Databases & Cloud** | PostgreSQL, MongoDB, SQLite, SQLAlchemy, Docker, Kubernetes, Vercel, Firebase |
-| **CS Fundamentals** | Data Structures & Algorithms, DBMS, Computer Networks, Operating Principles |
+| **CS Fundamentals** | Data Structures & Algorithms, DBMS, Computer Networks, Computing Orientation |
 
----
+</details>
 
-## Certifications
+<details>
+<summary><b>Click to expand Certifications &amp; Campus Leadership</b></summary>
 
-| Certification | Issuer |
+| Credential / Role | Organization |
 | :--- | :--- |
 | **Oracle Cloud Infrastructure Certified AI Foundations Associate** | Oracle |
 | **AI with Python** | Infosys |
 | **Python Programming** | Infosys Springboard |
 | **C++ Programming** | Infosys Springboard |
 | **HTML & Web Development** | Infosys |
+| **Editor** | Macbease Startup |
+| **Volunteer** | Student Career Committee |
+
+</details>
 
 ---
 
-## GitHub Analytics
+## Live GitHub Analytics
 
 <div align="center">
 
@@ -175,18 +187,17 @@ currently_open_to: Web Development, Software Engineering & AI/ML Internships
 
 <img src="https://streak-stats.demolab.com/?user=ThirupathiMaraveni&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+
 </div>
 
 ---
 
 <div align="center">
 
-### Let's Connect & Collaborate
-
-[![Portfolio](https://img.shields.io/badge/Visit%20Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://thirupathi-portfolio-one.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirupathimaraveni)
-[![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirupathimaraveni21@gmail.com)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:1e3a8a,100:0f172a&height=110&section=footer" alt="Footer Wave" />
+<!-- Animated Flowing Wave Footer -->
+<img width="100%" src="./assets/footer-wave.svg" alt="Footer Wave" />
 
 </div>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="100%" fill="none">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1200" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+  <path d="M0 36 Q 300 0 600 32 T 1200 24 L 1200 140 L 0 140 Z" fill="url(#fGrad)" opacity="0.92">
+    <animate attributeName="d"
+      values="M0 36 Q 300 0 600 32 T 1200 24 L 1200 140 L 0 140 Z;
+              M0 24 Q 300 54 600 18 T 1200 40 L 1200 140 L 0 140 Z;
+              M0 36 Q 300 0 600 32 T 1200 24 L 1200 140 L 0 140 Z"
+      dur="7s" repeatCount="indefinite" />
+  </path>
+  <text x="600" y="84" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700" class="sans">
+    Always learning. Always shipping. Let's build something unforgettable.
+  </text>
+  <text x="600" y="112" text-anchor="middle" fill="#A7F3D0" font-size="12.5" class="mono">
+    github.com/ThirupathiMaraveni  ·  thirupathimaraveni21@gmail.com
+  </text>
+</svg>

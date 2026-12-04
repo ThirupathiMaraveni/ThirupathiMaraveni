@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 285" width="100%" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1100" y2="285" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090E1A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      @keyframes fadeLine {
+        0% { opacity: 0; transform: translateX(-6px); }
+        100% { opacity: 1; transform: translateX(0); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .l1 { animation: fadeLine 0.5s ease-out 0.1s both; }
+      .l2 { animation: fadeLine 0.5s ease-out 0.5s both; }
+      .l3 { animation: fadeLine 0.5s ease-out 0.9s both; }
+      .l4 { animation: fadeLine 0.5s ease-out 1.3s both; }
+      .l5 { animation: fadeLine 0.5s ease-out 1.7s both; }
+      .l6 { animation: fadeLine 0.5s ease-out 2.1s both; }
+      .l7 { animation: fadeLine 0.5s ease-out 2.5s both; }
+      .cursor { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="285" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="2" />
+  <!-- Top Window Bar -->
+  <path d="M2 14C2 7.373 7.373 2 14 2H1086C1092.627 2 1098 7.373 1098 14V40H2V14Z" fill="#1E293B" />
+  <circle cx="24" cy="21" r="6" fill="#EF4444" />
+  <circle cx="44" cy="21" r="6" fill="#F59E0B" />
+  <circle cx="64" cy="21" r="6" fill="#10B981" />
+  <text x="550" y="25" text-anchor="middle" fill="#94A3B8" font-size="12.5" font-weight="600" class="mono">thirupathi@lpu:~/projects — profile.sh</text>
+
+  <!-- Terminal Body -->
+  <g class="mono" font-size="14.5">
+    <g class="l1">
+      <text x="28" y="74" fill="#10B981" font-weight="700">$</text>
+      <text x="46" y="74" fill="#38BDF8">whoami --details</text>
+    </g>
+    <g class="l2">
+      <text x="46" y="102" fill="#E2E8F0">→ Thirupathi Maraveni  |  B.Tech CSE (AI/ML) @ Lovely Professional University (Aug 2025 – Present)</text>
+    </g>
+    <g class="l3">
+      <text x="28" y="136" fill="#10B981" font-weight="700">$</text>
+      <text x="46" y="136" fill="#38BDF8">cat focus_areas.json</text>
+    </g>
+    <g class="l4">
+      <text x="46" y="164" fill="#5EEAD4">{ "building": "Vernacular (21-lang AI teaching assistant), Mendverse AI, CareerLens" }</text>
+    </g>
+    <g class="l5">
+      <text x="46" y="192" fill="#FDE047">{ "leadership": ["Editor @ Macbease Startup", "Volunteer @ Student Career Committee"] }</text>
+    </g>
+    <g class="l6">
+      <text x="28" y="226" fill="#10B981" font-weight="700">$</text>
+      <text x="46" y="226" fill="#38BDF8">echo $OPEN_TO</text>
+    </g>
+    <g class="l7">
+      <text x="46" y="254" fill="#A7F3D0" font-weight="700">✓ Web Development · Software Engineering · AI/ML Internships</text>
+      <rect x="572" y="241" width="9" height="16" fill="#38BDF8" class="cursor" />
+    </g>
+  </g>
+</svg>
