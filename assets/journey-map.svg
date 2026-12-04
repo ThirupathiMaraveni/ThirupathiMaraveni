@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 255" width="100%" fill="none">
+  <defs>
+    <linearGradient id="trackGrad" x1="80" y1="125" x2="1080" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="glowDot" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="255" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.8" />
+  <text x="36" y="38" fill="#F8FAFC" font-size="16" font-weight="700" class="sans">Engineering Journey — How It All Connects</text>
+  <text x="1124" y="38" text-anchor="end" fill="#64748B" font-size="12" class="mono">2025 → Present</text>
+
+  <!-- Winding Metro Path -->
+  <path id="journeyPath"
+    d="M 110 132 C 210 132, 230 96, 335 96 C 440 96, 460 168, 580 168 C 700 168, 720 96, 825 96 C 930 96, 950 132, 1050 132"
+    stroke="#1E293B" stroke-width="6" stroke-linecap="round" />
+  <path
+    d="M 110 132 C 210 132, 230 96, 335 96 C 440 96, 460 168, 580 168 C 700 168, 720 96, 825 96 C 930 96, 950 132, 1050 132"
+    stroke="url(#trackGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.8s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Traveling Glowing Pulse Comet -->
+  <circle r="7" fill="#FDE047" filter="url(#glowDot)">
+    <animateMotion dur="6.5s" repeatCount="indefinite"
+      path="M 110 132 C 210 132, 230 96, 335 96 C 440 96, 460 168, 580 168 C 700 168, 720 96, 825 96 C 930 96, 950 132, 1050 132" />
+  </circle>
+
+  <!-- Station 1 -->
+  <g transform="translate(110, 132)">
+    <circle r="11" fill="#0F172A" stroke="#38BDF8" stroke-width="3" />
+    <circle r="4" fill="#38BDF8" />
+    <text x="0" y="34" text-anchor="middle" fill="#38BDF8" font-size="11.5" font-weight="700" class="mono">AUG 2025</text>
+    <text x="0" y="54" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">Started B.Tech CSE</text>
+    <text x="0" y="72" text-anchor="middle" fill="#94A3B8" font-size="11" class="sans">LPU · AI &amp; ML Track</text>
+  </g>
+
+  <!-- Station 2 -->
+  <g transform="translate(335, 96)">
+    <circle r="11" fill="#0F172A" stroke="#818CF8" stroke-width="3" />
+    <circle r="4" fill="#818CF8" />
+    <text x="0" y="-26" text-anchor="middle" fill="#A5B4FC" font-size="11.5" font-weight="700" class="mono">FOUNDATIONS</text>
+    <text x="0" y="34" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">Python, C++ &amp; CS Core</text>
+    <text x="0" y="52" text-anchor="middle" fill="#94A3B8" font-size="11" class="sans">Infosys Certified · DSA</text>
+  </g>
+
+  <!-- Station 3 -->
+  <g transform="translate(580, 168)">
+    <circle r="11" fill="#0F172A" stroke="#14B8A6" stroke-width="3" />
+    <circle r="4" fill="#14B8A6" />
+    <text x="0" y="-26" text-anchor="middle" fill="#5EEAD4" font-size="11.5" font-weight="700" class="mono">LEADERSHIP</text>
+    <text x="0" y="34" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">Campus &amp; Startup Roles</text>
+    <text x="0" y="52" text-anchor="middle" fill="#94A3B8" font-size="11" class="sans">Macbease · Career Comm.</text>
+  </g>
+
+  <!-- Station 4 -->
+  <g transform="translate(825, 96)">
+    <circle r="11" fill="#0F172A" stroke="#38BDF8" stroke-width="3" />
+    <circle r="4" fill="#38BDF8" />
+    <text x="0" y="-26" text-anchor="middle" fill="#7DD3FC" font-size="11.5" font-weight="700" class="mono">APPLIED AI</text>
+    <text x="0" y="34" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">Oracle AI + 3 Live Apps</text>
+    <text x="0" y="52" text-anchor="middle" fill="#94A3B8" font-size="11" class="sans">CareerLens &amp; Mendverse</text>
+  </g>
+
+  <!-- Station 5 -->
+  <g transform="translate(1050, 132)">
+    <circle r="13" fill="#0F172A" stroke="#F59E0B" stroke-width="3.5" />
+    <circle r="5" fill="#FDE047">
+      <animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="0" y="34" text-anchor="middle" fill="#FDE047" font-size="11.5" font-weight="700" class="mono">FLAGSHIP</text>
+    <text x="0" y="54" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="700" class="sans">Vernacular (21 Langs)</text>
+    <text x="0" y="72" text-anchor="middle" fill="#94A3B8" font-size="11" class="sans">Live on Vercel &amp; Render</text>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 235" width="100%" fill="none">
+  <defs>
+    <linearGradient id="barFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      @keyframes meterSweep {
+        0% { width: 0px; }
+        35%, 85% { width: 256px; }
+        100% { width: 0px; }
+      }
+      @keyframes packetMove {
+        0% { transform: translateX(0px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(250px); opacity: 0; }
+      }
+      .meter { animation: meterSweep 5.5s ease-in-out infinite; }
+      .packet { animation: packetMove 2.8s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="235" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="1.8" />
+  <text x="32" y="34" fill="#5EEAD4" font-size="12" font-weight="700" class="mono">LIVE ARCHITECTURE SNAPSHOT  ·  VERNACULAR 10-STEP PIPELINE</text>
+
+  <!-- Left Box: Classroom Input -->
+  <g transform="translate(32, 54)">
+    <rect width="340" height="148" rx="12" fill="#0F172A" stroke="#334155" />
+    <text x="18" y="26" fill="#94A3B8" font-size="11" font-weight="700" class="mono">INPUT (ENGLISH · SHORTHAND)</text>
+    <text x="18" y="64" fill="#F8FAFC" font-size="16" font-weight="600" class="sans">"Fig. 1: The sun heats water</text>
+    <text x="18" y="88" fill="#F8FAFC" font-size="16" font-weight="600" class="sans">in rivers and oceans."</text>
+    <rect x="18" y="108" width="128" height="24" rx="6" fill="#1E293B" />
+    <text x="82" y="124" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700" class="mono">Fig. → Figure</text>
+    <rect x="156" y="108" width="128" height="24" rx="6" fill="#1E293B" />
+    <text x="220" y="124" text-anchor="middle" fill="#A5B4FC" font-size="11" font-weight="700" class="mono">Digits: [1]</text>
+  </g>
+
+  <!-- Middle Animated Pipeline Stream -->
+  <g transform="translate(396, 78)">
+    <line x1="8" y1="48" x2="278" y2="48" stroke="#1E293B" stroke-width="4" stroke-linecap="round" />
+    <line x1="8" y1="48" x2="278" y2="48" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite" />
+    </line>
+    <circle cx="14" cy="48" r="5" fill="#5EEAD4" class="packet" />
+
+    <rect x="16" y="8" width="76" height="24" rx="6" fill="#131C2E" stroke="#38BDF8" />
+    <text x="54" y="24" text-anchor="middle" fill="#BAE6FD" font-size="10.5" font-weight="700" class="mono">Detect</text>
+
+    <rect x="104" y="8" width="80" height="24" rx="6" fill="#131C2E" stroke="#818CF8" />
+    <text x="144" y="24" text-anchor="middle" fill="#C7D2FE" font-size="10.5" font-weight="700" class="mono">Translate</text>
+
+    <rect x="196" y="8" width="76" height="24" rx="6" fill="#131C2E" stroke="#10B981" />
+    <text x="234" y="24" text-anchor="middle" fill="#A7F3D0" font-size="10.5" font-weight="700" class="mono">Verify</text>
+
+    <text x="142" y="76" text-anchor="middle" fill="#94A3B8" font-size="11" class="mono">34% Script · 22% Len · 16% Num</text>
+    <text x="142" y="94" text-anchor="middle" fill="#64748B" font-size="10.5" class="mono">Model Confidence capped at 20%</text>
+  </g>
+
+  <!-- Right Box: Verified Telugu Output -->
+  <g transform="translate(700, 54)">
+    <rect width="428" height="148" rx="12" fill="#0F172A" stroke="#0D9488" stroke-width="1.5" />
+    <text x="18" y="26" fill="#5EEAD4" font-size="11" font-weight="700" class="mono">OUTPUT (TELUGU · VERIFIED)</text>
+    <rect x="332" y="12" width="78" height="22" rx="11" fill="#064E3B" stroke="#10B981" />
+    <text x="371" y="27" text-anchor="middle" fill="#A7F3D0" font-size="11" font-weight="800" class="mono">GREEN</text>
+
+    <text x="18" y="62" fill="#FFFFFF" font-size="15" font-weight="600" class="sans">చిత్రం 1: సూర్యుడు నదులు మరియు</text>
+    <text x="18" y="86" fill="#FFFFFF" font-size="15" font-weight="600" class="sans">సముద్రాలలోని నీటిని వేడి చేస్తాడు.</text>
+
+    <!-- Quality Score Bar -->
+    <text x="18" y="114" fill="#94A3B8" font-size="11" class="mono">Quality Score</text>
+    <text x="410" y="114" text-anchor="end" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">94% · Ready for Class</text>
+    <rect x="18" y="124" width="392" height="8" rx="4" fill="#1E293B" />
+    <rect x="18" y="124" width="256" height="8" rx="4" fill="url(#barFill)" class="meter" />
+  </g>
+</svg>
